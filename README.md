@@ -50,8 +50,14 @@ Cart Overhaul is a downhill racer about a shopping cart, a very steep hill and s
 |---|---|---|
 | **Couch co-op** | 2 players, split screen | One Windows PC |
 | **Couch versus** | 2 players, split screen | One Windows PC |
+| **Couch party** | 2 players, split screen | One Windows PC |
+| **Online party** | 2 to 4 players | Windows and Android, together |
 | **Online versus** | 2 to 4 players | Windows and Android, together |
 | **Online co-op** | 2 to 4 players | Windows and Android, together |
+
+**Party.** Five quick hills, five silly rules, one crown. The last round counts double, so nobody is out of it until the end.
+
+![The last round of a party: Tiny Carts, counts double](images/party.jpg)
 
 **On the couch.** Two carts on one screen, with two controllers or sharing a keyboard. Team up and share the coins, or race to see who gets furthest.
 
@@ -77,6 +83,18 @@ Cart Overhaul is a downhill racer about a shopping cart, a very steep hill and s
 
 ![A boat on a jungle river with lava close behind](images/mount-kablooey.jpg)
 
+## Take the risky road
+
+The road splits. **EASY** is wide and calm. **RISKY** is narrow, bumpy and full of coins. Skim past things without touching them for close calls, and strike a pose in the air to build a combo.
+
+![Rolling down the narrow risky road beside the easy one](images/split-road.jpg)
+
+## A new wild hill every week
+
+The same hill for everybody, with a silly rule on top, such as moon gravity.
+
+![The weekly wild hill with moon gravity](images/weekly-hill.jpg)
+
 ## Build it, break it, build it better
 
 | Upgrade your ride in the garage | Grab foam dice for a random item |
@@ -87,6 +105,8 @@ Cart Overhaul is a downhill racer about a shopping cart, a very steep hill and s
 - **12 silly items**, from bowling balls and marbles to a homing pigeon
 - **8 riders** to unlock and dress up, with paint and hats
 - **A new daily hill every day**, the same for everybody, with a top 10 board and ghost carts to race
+- **Race your own ghost:** your best run drives beside you, and you can switch it off
+- **15 hidden golden gnomes** to find, for hats, paint and a horn
 - **Medals, achievements and challenges**
 - **Keyboard, controller or touch** controls
 - **Accessibility options:** bigger text, colour-blind modes, sound cues on screen, calmer motion and more
