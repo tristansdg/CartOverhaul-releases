@@ -85,9 +85,17 @@ Cart Overhaul is a downhill racer about a shopping cart, a very steep hill and s
 
 ## Take the risky road
 
-The road splits. **EASY** is wide and calm. **RISKY** is narrow, bumpy and full of coins. Skim past things without touching them for close calls, and strike a pose in the air to build a combo.
+The road splits. **EASY** is wide and calm. **RISKY** makes you thread the gaps, and something always jumps out: a swinging tyre, a rolling barrel or a falling parcel. Get through without a bump and you win the jackpot: coins, a full boost bar and a better multiplier.
+
+Tricks fill your boost too. Skim past things without touching them for close calls, and strike a pose in the air to build a combo.
 
 ![Rolling down the narrow risky road beside the easy one](images/split-road.jpg)
+
+## Silly mode
+
+Giant carts, tiny carts, moon gravity, no brakes, bowling balls for everybody. Pick a silly rule in the garage, or let the game pick one, and take it down any hill you have opened.
+
+![Choosing one of eight silly rules in the garage](images/silly-mode.jpg)
 
 ## A new wild hill every week
 
